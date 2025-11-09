@@ -1,2 +1,0 @@
-# ilovenjs
-njs★짱
